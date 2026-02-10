@@ -1,0 +1,134 @@
+.mailbox-form-container {
+  min-height: calc(100vh - 100px);
+  background: linear-gradient(135deg, #f5f0e8 0%, #e8dfd0 100%);
+  padding: 3rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 
+    0 10px 40px rgba(0, 0, 0, 0.1),
+    0 0 0 1px rgba(0, 0, 0, 0.05);
+  padding: 3rem;
+  max-width: 500px;
+  width: 100%;
+  border-top: 6px solid #d4a574;
+  position: relative;
+}
+
+.form-card::before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: 20px;
+  right: 20px;
+  height: 6px;
+  background: #1a4d7a;
+  border-radius: 3px 3px 0 0;
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.form-title {
+  font-family: 'Courier New', monospace;
+  font-size: 2rem;
+  color: #1a4d7a;
+  margin: 0 0 0.5rem 0;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.form-subtitle {
+  font-family: 'Georgia', serif;
+  color: #666;
+  font-size: 0.95rem;
+  margin: 0;
+  font-style: italic;
+}
+
+.mailbox-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-label {
+  font-family: 'Georgia', serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #333;
+  letter-spacing: 0.3px;
+}
+
+.form-input,
+.form-select {
+  font-family: 'Georgia', serif;
+  font-size: 1rem;
+  padding: 0.875rem 1rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  background: #fafafa;
+  transition: all 0.3s ease;
+  color: #333;
+}
+
+.form-input:focus,
+.form-select:focus {
+  outline: none;
+  border-color: #1a4d7a;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(26, 77, 122, 0.1);
+}
+
+.form-input::placeholder {
+  color: #999;
+  font-style: italic;
+}
+
+.form-select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  padding-right: 2.5rem;
+}
+
+.form-submit-btn {
+  font-family: 'Georgia', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #1a4d7a 0%, #2c5f8d 100%);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(26, 77, 122, 0.3);
+}
+
+.form-submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(26, 77, 122, 0.4);
+  background: linear-gradient(135deg, #2c5f8d 0%, #3d6f9e 100%);
+}
+
+.form-submit-btn:active {
+  transform: translateY(0);
+}

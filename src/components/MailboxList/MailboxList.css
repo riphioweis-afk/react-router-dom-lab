@@ -1,0 +1,137 @@
+.mailbox-list-container {
+  min-height: calc(100vh - 100px);
+  background: linear-gradient(135deg, #f5f0e8 0%, #e8dfd0 100%);
+  padding: 3rem 2rem;
+}
+
+.list-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.list-title {
+  font-family: 'Courier New', monospace;
+  font-size: 2.5rem;
+  color: #1a4d7a;
+  margin: 0 0 0.5rem 0;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.list-subtitle {
+  font-family: 'Georgia', serif;
+  color: #666;
+  font-size: 1.1rem;
+  margin: 0;
+  font-style: italic;
+}
+
+.mailbox-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.mail-box {
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, #fff 0%, #f9f9f9 100%);
+  border: 3px solid #1a4d7a;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+  box-shadow: 
+    0 4px 12px rgba(0, 0, 0, 0.1),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.mail-box::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: #d4a574;
+}
+
+.mail-box:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 
+    0 12px 24px rgba(0, 0, 0, 0.15),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.05);
+  border-color: #2c5f8d;
+}
+
+.box-number {
+  font-family: 'Courier New', monospace;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1a4d7a;
+  letter-spacing: 1px;
+}
+
+.box-icon {
+  font-size: 3rem;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+/* Empty state */
+.empty-state {
+  max-width: 500px;
+  margin: 4rem auto;
+  text-align: center;
+  padding: 3rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.empty-icon {
+  font-size: 5rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.5;
+}
+
+.empty-state h2 {
+  font-family: 'Courier New', monospace;
+  color: #1a4d7a;
+  margin: 0 0 1rem 0;
+  font-size: 1.8rem;
+}
+
+.empty-state p {
+  font-family: 'Georgia', serif;
+  color: #666;
+  margin: 0 0 2rem 0;
+  font-size: 1.1rem;
+}
+
+.empty-cta {
+  display: inline-block;
+  font-family: 'Georgia', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #1a4d7a 0%, #2c5f8d 100%);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(26, 77, 122, 0.3);
+}
+
+.empty-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(26, 77, 122, 0.4);
+}
