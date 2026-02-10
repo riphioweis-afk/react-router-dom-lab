@@ -22,7 +22,7 @@ export default defineConfig([
         sourceType: 'module',
       },
     },
-        rules: {
+       rules: {
       ...js.configs.recommended.rules,
       ...react.configs.recommended.rules,
       ...react.configs['jsx-runtime'].rules,
